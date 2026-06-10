@@ -28,7 +28,8 @@ public class DemoApplication {
 						new Product(null, "HP 24-inch Monitor", 159.99),
 						new Product(null, "Nintendo Switch Console", 299.00),
 						new Product(null, "Kindle Paperwhite", 129.99),
-						new Product(null, "Premium Coffee Beans - 1kg", 24.50)
+						new Product(null, "Premium Coffee Beans - 1kg", 24.50),
+						new Product(null, "iPhone 17", 17500.00)
 				));
 			}
 		};
